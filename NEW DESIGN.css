@@ -1,7 +1,7 @@
 .Display{
   width: 450px;
   height: 100px;
-  border: 2px solid #0000009f;
+  border: 5px solid #265500;
   bottom: 470px;
   text-align: center;
 
@@ -16,6 +16,14 @@
   font-size: xx-large;
 }
 
+.title{
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  color:rgb(77, 155, 77);
+  font-style:normal;
+  font-size: xx-large;
+  justify-self: center;
+  border:2px solid #caffc8;
+}
 .Calculator{
   width: 500px;
   height: 600px;
@@ -52,7 +60,7 @@
   height: 50px;
   border: 1px solid #0000;
   background-color: hsl(0, 0%, 78%);
-     border: 5px solid #ffffff;
+     border: 5px solid #e0e0e0;
   font-size: larger;
   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
 
@@ -755,9 +763,5 @@
   justify-content: center;
   justify-items: center;
 
-
-}
-
-.input{
 
 }
